@@ -44,3 +44,8 @@ Proyek ini menggunakan **utility responsive Tailwind** (misalnya `sm:`, `md:`, `
 Contoh:
 ```html
 <img class="w-24 h-24 sm:w-32 sm:h-32 rounded-full">
+
+Pertanyaan reflektif
+1. Keputusan grid-cols/gap di tiap breakpoint — kenapa begitu?
+2. Bagaimana memanfaatkan utility responsive Tailwind untuk memecahkan masalah layout di mobile?
+3. Trade-off antara memakai banyak utility classes vs membuat component CSS tersendiri
